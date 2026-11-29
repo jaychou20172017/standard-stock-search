@@ -30,10 +30,10 @@ The existing repository records release v0.1.12 and local Codex testing. The new
 
 Chinese and English documentation share the same code. Excel labels, command messages and enum values remain Chinese. This draft updates instructions and shared report validation. Nineteen logic tests and five portable-backend tests passed. Old task JSON requires real evidence enrichment. Quote source market is independent of checklist membership and currency; unresolved markets cannot qualify.
 
-Feedback and license
+<sub>Feedback and license</sub>
 
 Record the client and OS versions, skill version, setup issues, first-task outcome and actual repeat usage. Use the [feedback questions](docs/promotion/feedback.md) and remove sensitive information before posting publicly.
 
-Copyright (c) 2026 Zhou Jie. Source-available under a custom license. Free for noncommercial use; all other use requires prior written authorization. Agent subscriptions and third-party costs are separate. This is not presented as a standard open-source license.
+<sub>Copyright (c) 2026 Zhou Jie. Source-available under a custom license. Free for noncommercial use; all other use requires prior written authorization. Agent subscriptions and third-party costs are separate. This is not presented as a standard open-source license.</sub>
 
-See [LICENSE](LICENSE), the [English translation](LICENSE.en.md), and [commercial licensing](standard-stock-search/COMMERCIAL-LICENSE.en.md). Contact: 3504264104@qq.com.
+<sub>See [LICENSE](LICENSE), the [English translation](LICENSE.en.md), and [commercial licensing](standard-stock-search/COMMERCIAL-LICENSE.en.md). Contact: 3504264104@qq.com.</sub>

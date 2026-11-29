@@ -56,10 +56,10 @@
 
 欢迎用一个公开型号试跑，并按[反馈问题](docs/promotion/feedback.md)记录安装、首次任务和再次使用情况。公开反馈请先脱敏。
 
-许可
+<sub>许可</sub>
 
-Copyright (c) 2026 Zhou Jie。
+<sub>Copyright (c) 2026 Zhou Jie。</sub>
 
-源码公开，采用自定义许可。非商业用途免费使用，其他使用须取得书面授权；不标称为标准开源许可。Agent 订阅或其他第三方费用另计。
+<sub>源码公开，采用自定义许可。非商业用途免费使用，其他使用须取得书面授权；不标称为标准开源许可。Agent 订阅或其他第三方费用另计。</sub>
 
-完整条款见[LICENSE](LICENSE)，申请方式见[商业授权说明](standard-stock-search/COMMERCIAL-LICENSE.md)。商业授权联系：3504264104@qq.com。
+<sub>完整条款见[LICENSE](LICENSE)，申请方式见[商业授权说明](standard-stock-search/COMMERCIAL-LICENSE.md)。商业授权联系：3504264104@qq.com。</sub>
