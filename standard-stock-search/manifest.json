@@ -16,6 +16,8 @@
   "references/platforms.md",
   "references/client-adapters.md",
   "scripts/core.mjs",
+  "scripts/evidence_audit.mjs",
+  "references/evidence-rules.md",
   "scripts/read_input.py",
   "scripts/workbook.mjs",
   "scripts/report_data.mjs",

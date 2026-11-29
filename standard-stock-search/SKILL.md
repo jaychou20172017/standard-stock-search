@@ -13,6 +13,10 @@ English instructions: [SKILL.en.md](SKILL.en.md)，英文运行规则位于refer
 
 ## 执行
 
+渠道必查名单不决定报价地域。逐条核实来源站点及服务市场，不按币种或渠道名称推定CN/GLOBAL；中国站受阻后取得的海外站报价单列。详见证据规则“清单归属与报价地域分开”。
+
+检索前读取 [一致性与证据规则](references/evidence-rules.md)，保存必查清单；报告前补齐SKU库存关联、证据分层和适用阶梯数据。脚本拒绝证据字段缺失或矛盾的报告，旧任务不能自动认定为已核实。
+
 首次在一台电脑运行时执行 `python3 scripts/check_runtime.py`，只检查本地工具，不代表联网及客户端能力验证通过。缺失依赖按 platforms.md 处理。
 
 环境检查返回backend=portable-python时，用 `python3 scripts/workbook_portable.py` 替换下述 `node scripts/workbook.mjs`，其template/report/questions参数相同；仍需Node运行共享校验，但不需要artifact-tool。不要因专用组件缺失就放弃可用的备用后端。

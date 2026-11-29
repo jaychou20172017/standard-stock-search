@@ -67,4 +67,4 @@ Other installer profiles: `comate` and `qwen-code`. Qwen Code is distinct from t
 
 ## License
 
-Noncommercial and internal business use are free under the custom license. External commercialization needs Zhou Jie's written authorization: 3504264104@qq.com. See [license translation](../../LICENSE.en.md).
+Noncommercial use is free under the custom license. All other use requires Zhou Jie's written authorization: 3504264104@qq.com. See [license translation](../../LICENSE.en.md).

@@ -1,5 +1,9 @@
 # 任务 JSON 合同
 
+报价新增必填source_site、source_market、source_market_evidence，见证据规则地域章节。CN市场对应region=CN，其他或UNKNOWN对应GLOBAL；UNKNOWN不合格。region与币种、清单归属、发货地分别记录。报告“搜索地域”列表示报价来源市场分组，详细市场及依据在“判定依据”显示。
+
+新报告必填字段及校验见 [证据规则](evidence-rules.md)：coverage各阶段的checks；报价source_level、source_excerpt；库存的stock_scope、stock_sku、stock_evidence；型号/库存映射（需要时）；原装及配送证据（判true时）；价格price_tiers、price_evidence（有数值报价时）。旧JSON需补真实证据才能生成新报告。
+
 互动任务可给需求加 status（待补充或待用户确认）及必填 pending_reason、source_row、original_id。这两种状态的需求在总报告保留，不要求伪造检索覆盖，不进入合格报价排名。其余需求仍必须完成原有覆盖检查。--batch返回questions，包含issue_id、request_id、source_row、question；用户决定不由脚本自动接受，按interaction.md核对后才更新需求/规则。修复输入后清除待补充状态；已完成原条件搜索但等待拼单/替代决定时可保留原结果，以待用户确认状态交付，不声称全任务完成。
 
 报告三个sheet的列标题及正文全部统一水平居中、垂直居中，包括文字、数字、链接及未知占位内容，不再按数据类型区分对齐。规则由 scripts/quote_format.mjs 维护，不改变原始数据。

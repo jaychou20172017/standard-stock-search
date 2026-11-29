@@ -19,6 +19,9 @@ class PortableTests(unittest.TestCase):
         self.request={'id':'001','name':'模拟商品','brand':'模拟品牌','model':'0001-A','quantity':20,'unit':'个','country':'中国','city':'武汉'}
         c={'complete':True,'queries':['离线模拟'],'scope':'测试','stop_reason':'测试完成'}
         self.task={'requests':[self.request],'quotes':[{'request_id':'001','channel':'模拟渠道','region':'CN','brand':'模拟品牌','model':'0001-A','url':'https://example.com/test','checked_at':'2026-11-15T10:00:00+08:00','evidence':'模拟记录，非真实报价','exact':True,'original_verified':True,'conditions_met':True,'pack_units':10,'stock_packs':3,'moq_packs':1,'multiple_packs':1,'price_pack':100,'currency':'CNY','tier_min_packs':1,'tax':'含税','notes':'=1+1'}],'coverage':{'001':{'mainland':c}}}
+        c['checks']=[{'kind':k,'target':'模拟站点','query':'离线模拟','status':'checked','result':'仅测试'} for k in ['manufacturer','authorized','industrial','platform']]
+        self.task['quotes'][0].update(source_site='模拟中国站',source_market='CN',source_market_evidence='模拟市场设置中国大陆')
+        self.task['quotes'][0].update(source_level='confirmed',source_excerpt='模拟原文',stock_scope='sku',stock_sku='0001-A',stock_evidence='模拟库存3包装',authenticity_evidence='模拟原厂全新',delivery_evidence='模拟武汉配送',price_tiers=[{'min':1,'max':None,'price':100}],price_evidence='模拟阶梯')
         (self.root/'task.json').write_text(json.dumps(self.task,ensure_ascii=False))
 
     def tearDown(self):self.tmp.cleanup()

@@ -1,5 +1,9 @@
 # Standard Stock Search Skill — English instructions
 
+Classify each quote by its evidenced source market, never checklist membership or currency. Record source_site, source_market and source_market_evidence; retain blocked domestic checks separately from overseas fallback quotes.
+
+Before searching, read [evidence rules](references/evidence-rules.md), including its English execution contract. Reuse named coverage targets on reruns, bind stock to the specific SKU, and distinguish leads, page evidence and confirmed procurement conditions. Both report backends enforce the shared evidence audit; old JSON requires real evidence enrichment.
+
 [中文入口](SKILL.md). This is a translation of the same skill, not a second installation. Agents that require `SKILL.md` should load that entry and follow these English references when appropriate.
 
 Read [interaction](references/en/interaction.md) first. If there is no request and the count is unknown, ask how many items: one uses a chat form, multiple use `assets/采购需求模板.xlsx`. Existing complete input is validated directly. Destination is mandatory for each task.

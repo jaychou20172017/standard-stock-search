@@ -15,3 +15,6 @@ If no mainland channel meets exact identity, quantity, originality and procureme
 Use only obtained FX values with source/date, defined as CNY per original currency unit. A converted reference excludes unknown tax, freight and duty and is not landed cost. Different tax bases rank separately.
 
 Record evidence for every true flag. Merge repeated product/seller/condition records but preserve distinct tiers and conflicts; do not choose favorable snapshots from conflicting sources. Check coverage for every searched request before final JSON/export.
+# Required evidence consistency rules
+
+Read [evidence rules](../evidence-rules.md), including the English execution contract, before sourcing. The named coverage checklist, SKU-bound stock, evidence stages and quantity-tier checks apply to this workflow.

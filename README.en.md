@@ -2,27 +2,38 @@
 
 [中文](README.md) | English
 
-Search for new, genuine, in-stock standard products across categories. Start with mainland China and expand globally for each item when no mainland channel satisfies the complete requirements. Keep all relevant quotes and evidence, and export a three-sheet Excel report.
+Search public stock sources using a brand, full part number, quantity and delivery destination. Organize prices, stock information, sources and items requiring confirmation in a three-sheet Excel report.
 
-## Start here
+[Watch the 76-second demo](docs/promotion/assets/demo.mp4) · [Example report](docs/promotion/example/现货搜索报告-试跑.xlsx) · [Quick start in Chinese](docs/promotion/quick-start.md)
 
-- [User guide](docs/en/user-guide.md)
-- [Requirements](docs/en/requirements.md)
-- [Implementation and release status](docs/en/project-status.md)
-- [Acceptance record](docs/en/acceptance.md)
-- [English skill instructions](standard-stock-search/SKILL.en.md)
-- [Chinese development history](development-status.md) (historical log; the English status document summarizes the current release)
+[![Demo cover in Chinese](docs/promotion/assets/cover.png)](docs/promotion/assets/demo.mp4)
 
-The portable skill is in `standard-stock-search/`. Read its instructions and run `python3 scripts/check_runtime.py`. Copy the entire directory when installing; do not copy development dependencies or procurement data. See the user guide for commands and client limitations.
+## Recorded trial
 
-Chinese and English instructions use the same scripts and data contract. The current Excel template, report headings, CLI messages and JSON enum values remain Chinese. [Field translations](docs/en/user-guide.md#excel-fields) help English-speaking users; this release does not claim a fully English Excel/CLI interface.
+The current downloadable example covers OMRON E2E-X2D1-N 2M, 20 units, Shenzhen, China. The bounded public search on November 29, 2026 records checks or access barriers for ten named channels, eight product leads, and zero fully confirmed offers. Cached quantities are historical observations, not live availability.
 
-## License
+The 76-second video and cover show the earlier WorkBuddy E2E-X5ME1-Z case; they are historical workflow demonstrations, not a recording of this new report. See the [case notes](docs/promotion/case-study.md).
 
-Copyright (c) 2026 Zhou Jie. Noncommercial use and internal business use are free under the [custom license](LICENSE). External commercial distribution, paid services and commercial product integration require prior written authorization. Contact [3504264104@qq.com](mailto:3504264104@qq.com); see [commercial licensing](standard-stock-search/COMMERCIAL-LICENSE.en.md).
+## Outputs and requirements
 
-The [English license translation](LICENSE.en.md) is provided for convenience; the Chinese LICENSE governs. This is source-available software under a restricted-use license, not an OSI open-source license.
+- Demand summary: part number, quantity, destination and purchase conditions.
+- Channel quotation details: matching status, units, currencies, stock, sources and unresolved items.
+- Search notes: coverage, comparison rules and access limits.
 
-## Publication and privacy
+Search starts in mainland China and expands globally under the skill's rules. One product can be entered in chat; multiple products use the Excel template. The skill does not automatically log in, contact sellers or place orders.
 
-Publish source, documentation and the blank template only. Exclude `exports/`, outputs, credentials, dependencies and historical ZIP files. Build portable releases with `package_skill.py`; inspect staged files before uploading. A gitignore does not remove already tracked files.
+Download the repository ZIP, extract it and keep the complete inner `standard-stock-search/` directory, including SKILL.md, references, scripts and assets. Follow the [English user guide](docs/en/user-guide.md) and [platform requirements](standard-stock-search/references/en/platforms.md). The Agent must support web research, file reading and Excel creation. Dependencies are not bundled.
+
+## Verification status
+
+The existing repository records release v0.1.12 and local Codex testing. The new WorkBuddy evidence is a single user-provided recording and workbook; the client version, installation sequence and separate-computer validation are not documented. Instructions for other clients are not proof of successful end-to-end testing.
+
+Chinese and English documentation share the same code. Excel labels, command messages and enum values remain Chinese. This draft updates instructions and shared report validation. Nineteen logic tests and five portable-backend tests passed. Old task JSON requires real evidence enrichment. Quote source market is independent of checklist membership and currency; unresolved markets cannot qualify.
+
+## Feedback and license
+
+Record the client and OS versions, skill version, setup issues, first-task outcome and actual repeat usage. Use the [feedback questions](docs/promotion/feedback.md) and remove sensitive information before posting publicly.
+
+Copyright (c) 2026 Zhou Jie. Source-available under a custom license. Free for noncommercial use; all other use requires prior written authorization. Agent subscriptions and third-party costs are separate. This is not presented as a standard open-source license.
+
+See [LICENSE](LICENSE), the [English translation](LICENSE.en.md), and [commercial licensing](standard-stock-search/COMMERCIAL-LICENSE.en.md). Contact: 3504264104@qq.com.

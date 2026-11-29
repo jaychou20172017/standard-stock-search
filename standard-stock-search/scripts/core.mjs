@@ -2,6 +2,8 @@ export const headers=['需求编号','产品名称','品牌','完整型号','需
 const num=x=>typeof x==='number'&&Number.isFinite(x);
 export function evaluate(r,q){
  const reasons=[];
+ if(q.source_market==='UNKNOWN')reasons.push('报价来源市场未确认');
+ if(q.source_level&&q.source_level!=='confirmed')reasons.push('证据尚未达到采购条件已确认');
  for(const [k,label] of [['exact','型号/关键规格未确认完全匹配'],['original_verified','全新原装待核验'],['conditions_met','配送/交期/其他采购条件待确认']]) if(q[k]!==true) reasons.push(label);
  const pack=q.pack_units;
  if(!num(pack)||pack<=0) reasons.push('包装换算未知');
