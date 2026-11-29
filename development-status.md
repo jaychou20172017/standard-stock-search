@@ -1,3 +1,6 @@
+> 当前许可（2026-11-29）：非商业用途免费，其他使用须事先取得书面授权。下文历史版本记录中的许可口径仅描述当时版本，不适用于当前版本。以仓库 LICENSE 为准。
+> Current terms: free for noncommercial use; all other use requires prior written authorization. Historical terms below describe earlier versions only. See LICENSE.
+
 [English](docs/en/project-status.md) | [中文首页](README.md)
 
 ## 2026-11-15 便携Excel备用后端（v0.1.9）
