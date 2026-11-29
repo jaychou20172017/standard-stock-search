@@ -56,7 +56,7 @@
 
 欢迎用一个公开型号试跑，并按[反馈问题](docs/promotion/feedback.md)记录安装、首次任务和再次使用情况。公开反馈请先脱敏。
 
-## 许可
+许可
 
 Copyright (c) 2026 Zhou Jie。
 

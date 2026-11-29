@@ -30,7 +30,7 @@ The existing repository records release v0.1.12 and local Codex testing. The new
 
 Chinese and English documentation share the same code. Excel labels, command messages and enum values remain Chinese. This draft updates instructions and shared report validation. Nineteen logic tests and five portable-backend tests passed. Old task JSON requires real evidence enrichment. Quote source market is independent of checklist membership and currency; unresolved markets cannot qualify.
 
-## Feedback and license
+Feedback and license
 
 Record the client and OS versions, skill version, setup issues, first-task outcome and actual repeat usage. Use the [feedback questions](docs/promotion/feedback.md) and remove sensitive information before posting publicly.
 
