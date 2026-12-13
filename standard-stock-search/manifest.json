@@ -26,5 +26,10 @@
   "scripts/quote_format.mjs",
   "scripts/check_runtime.py",
   "scripts/install_agent.py",
-  "assets/采购需求模板.xlsx"
+  "assets/采购需求模板.xlsx",
+  "VERSION",
+  "scripts/ensure_latest.py",
+  "scripts/run.py",
+  "references/updates.md",
+  "references/en/updates.md"
 ]

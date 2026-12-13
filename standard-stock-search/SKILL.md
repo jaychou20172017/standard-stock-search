@@ -5,6 +5,10 @@ description: 搜索标准品全新原装现货，单产品聊天收集需求、�
 
 # 标准品现货搜索skill
 
+## 每次调用的版本前置检查
+
+在收集需求、提供模板或检索前，先执行 `python3 scripts/ensure_latest.py`。只有ready=true且退出码0才能继续；发现新版会自动备份并更新。updated=true时重新读取本SKILL.md与所需参考文件，再执行本次任务。网络或更新失败时暂停，不静默使用旧版。具体见[更新说明](references/updates.md)。本地辅助脚本优先通过 `python3 scripts/run.py <脚本名> <参数>` 调用。无本地命令能力的客户端须核对官方正式最新版并重新导入，否则暂停说明限制。
+
 English instructions: [SKILL.en.md](SKILL.en.md)，英文运行规则位于references/en/。两种语言共用本目录脚本及中文Excel字段；按用户语言交流，不修改JSON键名或既有枚举值。
 
 先读取 references/interaction.md。尚无需求且数量不明时，先问本次有几个产品；1个给可复制的聊天填写格式，超过1个交付 assets/采购需求模板.xlsx。已有完整需求或文件直接检查，不重复询问数量。每次收货地必填，不用历史地址代填。

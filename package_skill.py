@@ -3,6 +3,7 @@ from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
 import argparse
 import json
+import hashlib
 
 root = Path(__file__).resolve().parent
 parser = argparse.ArgumentParser()
@@ -20,3 +21,9 @@ with ZipFile(args.output, 'x', compression=ZIP_DEFLATED) as z:
     for name in files:
         z.write(base / name, 'standard-stock-search/' + name)
 print(f'已打包 {len(files)} 个文件')
+
+archive = Path(args.output)
+checksum = archive.with_name(archive.name + '.sha256')
+with checksum.open('x', encoding='utf-8') as f:
+    f.write(hashlib.sha256(archive.read_bytes()).hexdigest() + '  ' + archive.name + '\n')
+print(f'校验文件：{checksum}')

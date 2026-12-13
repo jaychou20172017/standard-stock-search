@@ -63,3 +63,7 @@
 <sub>源码公开，采用自定义许可。非商业用途免费使用，其他使用须取得书面授权；不标称为标准开源许可。Agent 订阅或其他第三方费用另计。</sub>
 
 <sub>完整条款见[LICENSE](LICENSE)，申请方式见[商业授权说明](standard-stock-search/COMMERCIAL-LICENSE.md)。商业授权联系：3504264104@qq.com。</sub>
+
+## v0.1.13 运行前更新
+
+必查渠道名称统一为“京东工品汇”。每次调用先运行 `python3 scripts/ensure_latest.py`，核对GitHub最新正式发行版，发现新版自动备份、校验并更新后使用。失败则暂停。更新后重新读取规则；旧版首次需要安装含更新器的完整包。详见[更新机制](standard-stock-search/references/updates.md)。

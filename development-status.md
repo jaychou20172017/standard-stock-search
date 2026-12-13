@@ -1,3 +1,6 @@
+## 2026-12-13 v0.1.13更新
+渠道“京东工业”更名为“京东工品汇”（历史记录保留）。每次Skill调用先联网确认最新正式发行版，发现新版校验并备份更新；成功后重新读取规则，失败暂停。新增VERSION、ensure_latest.py及带版本前置检查的run.py；发行包附SHA256。旧版需首次手动安装，缺少脚本能力的客户端不宣称可自动更新。本轮通过11项更新测试、3项安装测试、5项便携后端测试、19项核心及证据测试，并通过官方Skill格式校验。上线后另做GitHub实际下载和升级验证。
+
 > 当前许可（2026-11-29）：非商业用途免费，其他使用须事先取得书面授权。下文历史版本记录中的许可口径仅描述当时版本，不适用于当前版本。以仓库 LICENSE 为准。
 > Current terms: free for noncommercial use; all other use requires prior written authorization. Historical terms below describe earlier versions only. See LICENSE.
 

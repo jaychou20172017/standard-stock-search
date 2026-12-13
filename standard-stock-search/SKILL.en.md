@@ -1,5 +1,7 @@
 # Standard Stock Search Skill — English instructions
 
+Before every invocation, run `python3 scripts/ensure_latest.py`. Continue only on exit 0 and ready=true. Updates install automatically after validation and backup; when updated=true, reread the installed instructions before proceeding. Failures pause the task. Use scripts/run.py for helper preflight. See [updates](references/en/updates.md); clients without commands must verify/reimport the official release or stop.
+
 Classify each quote by its evidenced source market, never checklist membership or currency. Record source_site, source_market and source_market_evidence; retain blocked domestic checks separately from overseas fallback quotes.
 
 Before searching, read [evidence rules](references/evidence-rules.md), including its English execution contract. Reuse named coverage targets on reruns, bind stock to the specific SKU, and distinguish leads, page evidence and confirmed procurement conditions. Both report backends enforce the shared evidence audit; old JSON requires real evidence enrichment.

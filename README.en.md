@@ -37,3 +37,7 @@ Record the client and OS versions, skill version, setup issues, first-task outco
 <sub>Copyright (c) 2026 Zhou Jie. Source-available under a custom license. Free for noncommercial use; all other use requires prior written authorization. Agent subscriptions and third-party costs are separate. This is not presented as a standard open-source license.</sub>
 
 <sub>See [LICENSE](LICENSE), the [English translation](LICENSE.en.md), and [commercial licensing](standard-stock-search/COMMERCIAL-LICENSE.en.md). Contact: 3504264104@qq.com.</sub>
+
+## v0.1.13 pre-run updates
+
+The required channel name is 京东工品汇 (JD Gongpinhui). Before each invocation, ensure_latest.py checks the latest official stable release and installs newer files with integrity checks and backups. Failures stop execution. Reread rules after updating. Legacy installations first need a complete package containing the updater. See [update mechanism](standard-stock-search/references/en/updates.md).
