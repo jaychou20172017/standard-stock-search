@@ -1,9 +1,9 @@
 // Headers and body share centered alignment, including unknown values.
 export function alignQuoteColumns(sheet,lastRow){
  const end=Math.max(5,lastRow);
- sheet.getRange(`A4:AH${end}`).format.verticalAlignment='center';
- sheet.getRange('A4:AH4').format.horizontalAlignment='center';
- sheet.getRange(`A5:AH${end}`).format.horizontalAlignment='center';
+ const area=sheet.getRange(`A4:AK${end}`);
+ area.format.verticalAlignment='center';
+ area.format.horizontalAlignment='center';
 }
 
 export function alignReportSheet(sheet,lastRow){

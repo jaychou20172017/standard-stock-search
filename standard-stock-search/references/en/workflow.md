@@ -1,5 +1,7 @@
 # Search workflow
 
+If a channel is blocked, continue checking other channels. Record the actual barrier in the request's coverage check (`status: "blocked"`, `result`) and optionally specify the missing fields in `follow_up` and lookup time in `checked_at`. Quote Details shows these as evidence requests outside qualified rankings. Ask first for evidence that may change the buying decision. Verify user-provided screenshots, channel exports or formal quotes against the source, model, quantity, destination and date before updating only the affected request and exporting the full report. Preserve the original blocked lookup record.
+
 [中文](../workflow.md)
 
 Process requests by ID across standard-product categories. Explicit unbranded/no-model input requires sufficiently unique specifications; clarify missing identity rather than infer it.

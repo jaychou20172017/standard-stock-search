@@ -47,6 +47,11 @@ if(mode==='template'){
  const task=JSON.parse(await fs.readFile(input,'utf8'));
  for(const d of buildSheets(mode,task)){
   const s=sheet(d.name,d.title,d.labels,d.rows,d.width);
+  if(d.name==='渠道报价明细'){
+   const area=s.getRange(`AJ4:AK${4+d.rows.length}`);
+   area.format.columnWidth=50;
+   s.getRange(`A4:AK${4+d.rows.length}`).format.autofitRows();
+  }
   if(mode==='questions'){
    s.getRange(`A4:G${4+d.rows.length}`).format.horizontalAlignment='center';
    s.getRange(`F5:F${4+d.rows.length}`).format.fill='#FFF8DF';
@@ -62,7 +67,7 @@ await (await SpreadsheetFile.exportXlsx(wb)).save(dest);
 if(process.env.STOCK_PREVIEW_DIR){
  await fs.mkdir(process.env.STOCK_PREVIEW_DIR,{recursive:true});
  for(const s of wb.worksheets.items){
-  const cols=s.name==='渠道报价明细'?34:s.name==='需求汇总'?11:s.name==='采购需求'?12:2;
+  const cols=s.name==='渠道报价明细'?37:s.name==='需求汇总'?11:s.name==='采购需求'?12:2;
   for(let start=0;start<cols;start+=6){
    const letter=n=>{let x='';for(n++;n;n=Math.floor((n-1)/26))x=String.fromCharCode(65+(n-1)%26)+x;return x;};
    const range=`${letter(start)}1:${letter(Math.min(cols-1,start+5))}11`;

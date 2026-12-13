@@ -41,7 +41,7 @@ def generate(mode,input_path,output):
         if ws.title=='需求汇总':
             for col in ['H','K']:ws.column_dimensions[col].width=50
         if ws.title=='渠道报价明细':
-            for col in ['X','Y','Z','AD','AF','AH']:ws.column_dimensions[col].width=55
+            for col in ['X','Y','Z','AD','AF','AH','AJ','AK']:ws.column_dimensions[col].width=55
             ws.column_dimensions['AA'].width=40
         if mode=='questions':
             for col in ['D','E','F']:ws.column_dimensions[col].width=45
